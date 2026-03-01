@@ -62,7 +62,7 @@ Follow these steps to run the project locally.
 
 1. **Clone and Install**
 ```bash
-git clone https://github.com/Gautamsajwan/vectorshift_assignment
+git clone https://github.com/sachindolase/Vectorshift-Frontend-Assessment
 cd frontend
 cp .env.example .env
 npm install
